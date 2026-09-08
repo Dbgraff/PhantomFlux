@@ -34,6 +34,7 @@ public class WindowFlicker : MonoBehaviour
         foreach(var go in windows)
         {
             var rend = go.GetComponent<Renderer>();
+            if (rend == null) continue;
             windowRenderers.Add(rend);
 
             float posAlongAxis = Vector3.Dot(go.transform.position, axis);
